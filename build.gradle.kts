@@ -31,7 +31,7 @@ mapOf(
     "coroutinesVersion" to "1.10.2",
 ).forEach({ (key, value) -> ext[key] = value })
 
-val jupiterVersion = "5.14.4"
+val jupiterVersion = "5.14.5"
 val kotestVersion = "5.9.1"
 
 repositories {

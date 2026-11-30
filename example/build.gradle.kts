@@ -14,7 +14,7 @@ java {
     }
 }
 
-val jupiterVersion = "5.14.4"
+val jupiterVersion = "5.14.5"
 
 dependencies {
     // Kotlin dependency
