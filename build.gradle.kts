@@ -5,7 +5,7 @@ import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 import org.jlleitschuh.gradle.ktlint.KtlintExtension
 
 plugins {
-    kotlin("jvm") version "2.4.21" apply false
+    kotlin("jvm") version "2.5.0" apply false
     id("com.google.protobuf") version "0.10.0" apply false
     `maven-publish`
     signing
@@ -31,7 +31,7 @@ mapOf(
     "coroutinesVersion" to "1.10.2",
 ).forEach({ (key, value) -> ext[key] = value })
 
-val jupiterVersion = "5.14.4"
+val jupiterVersion = "5.14.5"
 val kotestVersion = "5.9.1"
 
 repositories {
